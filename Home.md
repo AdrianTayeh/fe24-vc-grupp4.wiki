@@ -10,4 +10,4 @@ This wiki serves as the central hub for documentation related to the **fe24-vc-g
 4. [Features](./Features.md)
 5. [JavaScript Documentation](./JavaScript-Documentation.md)
 6. [Contributing](./Contributing.md)
-7. [FAQ](./FAQ.md)
+7. [FAQ](./FAQ)
