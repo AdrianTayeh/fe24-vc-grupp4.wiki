@@ -11,8 +11,10 @@ Follow these steps to set up the project locally:
    git clone https://github.com/AdrianTayehfe24-vc-grupp4.git
 
 2. Navigate to the project directory:
-   ```cd fe24-vc-grupp4
+   ```bash
+   cd fe24-vc-grupp4
 
 3. Install dependencies:
-   ```npm install
+   ```bash
+   npm install
 
