@@ -2,7 +2,7 @@
 
 Below is an overview of the project's folder structure:
 
-fe24-vc-grupp4/
+fe24-vc-grupp4/ <br>
 ├── css/                 # Stylesheets <br>
 │   └── style.css        # Main CSS file <br>
 ├── js/                  # JavaScript files <br>
