@@ -1,11 +1,12 @@
 # Welcome to the Project Wiki
 
-This is the official wiki for the **fe24-vc-grupp4** project. Here you will find all the necessary documentation, guides, and resources to help you understand and contribute to the project.
+This wiki serves as the central hub for documentation related to the **fe24-vc-grupp4** project. Each team member is responsible for documenting their respective areas, ensuring the project is well-documented and easy to understand.
 
 ## Table of Contents
-- [Project Overview](./Project-Overview.md)
-- [Getting Started](./Getting-Started.md)
-- [Folder Structure](./Folder-Structure.md)
-- [Features](./Features.md)
-- [Contributing](./Contributing.md)
-- [FAQ](./FAQ.md)
+1. [Project Overview](./Project-Overview.md)
+2. [Getting Started](./Getting-Started.md)
+3. [Folder Structure](./Folder-Structure.md)
+4. [Features](./Features.md)
+5. [JavaScript Documentation](./JavaScript-Documentation.md)
+6. [Contributing](./Contributing.md)
+7. [FAQ](./FAQ.md)
