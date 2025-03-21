@@ -26,9 +26,9 @@ This page documents the design decisions made during the development of the **fe
 ## Screenshots
 
 ### Light Mode
-![Light Mode Screenshot](https://google.com)
+![Light Mode Screenshot]()
 
 ### Dark Mode
-![Dark Mode Screenshot](https://google.com)
+![Dark Mode Screenshot]()
 
 
