@@ -120,7 +120,7 @@ This file manages the air quality and pollen data functionality.
 * **Description:** The purpose of this function is to refactor the display functionality. Instead of writing all functionality that checks for DOM-inputs  in both displayPollenInfo and displayAirQuality functions, the functionality is isolated in one function that based on factors such as input values decides which of the displaying functions that should run. The function listens on form and input elements and based on that data runs the correct display function. It also gets the current location of the user and displays pollen or AQ data for that location automatically.
    *
 * **Relevant commits:**
-
+[initializePollen function](https://github.com/AdrianTayeh/fe24-vc-grupp4/commit/d58db902a28b1284304ed1434e70aeab7ef58a2f)
 `displayPollenInfo(cityName)`
 
 * **Purpose:** Displays pollen info
