@@ -8,7 +8,9 @@ This page provides an overview of the key JavaScript files and functions used in
 This file handles the global functionality of the app, including theme toggling and hamburger menu implementation.
 
 ### Key Functions
-`setTheme(theme)`
+```js
+setTheme(theme)
+```
 * **Purpose:** Sets the theme of the app (light or dark).
 * **Description:**
     * Updates the `data-theme` attribute on the root element.
