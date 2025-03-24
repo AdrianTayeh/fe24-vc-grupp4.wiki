@@ -102,20 +102,6 @@ This file handles the weather functionality on the home page.
 * **Purpose:** Displays weather data.
 * **Description:** This function displays weather data for a specific city. Like many other functions in this project, the parameter takes the city name as a string and passes it in the fetch URL, getting the data for that specific location. It's used on the landing page and is used in other initialization functions to display the data. 
 
-function **intitializeWeather()** {
-  navigator.geolocation.getCurrentPosition(async (position) => {
-    const { latitude, longitude } = position.coords;
-    const cityName = **await getCityName(latitude, longitude)**;
-    console.log(cityName[0].name);
-    const currentData = **await weatherFetchCurrent(cityName[0].name)**; <============== In this function there are multiple functions that are ran 
-                                                                                         before the final displaying function is ran. 
-    console.log(currentData);
-    const forecast = **await weatherFetchForecast(cityName[0].name)**;
-    const cityNameIn = forecast.city.name;
-    **await displayWeatherData(cityNameIn)**;
-    return cityName;
-  });
-}
 
 
    *
