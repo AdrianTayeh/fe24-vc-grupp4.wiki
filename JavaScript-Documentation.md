@@ -16,7 +16,9 @@ setTheme(theme)
     * Updates the `data-theme` attribute on the root element.
     * Ensures the toggle switch reflects the current theme.
 
-`prefersDarkScheme()`
+```js
+prefersDarkScheme()
+```
 * **Purpose:** Detects the user's system preference for dark mode.
 * **Description:**
     * Automatically sets the initial theme based on user's system settings.
@@ -34,21 +36,27 @@ setTheme(theme)
 This file manages the interactive map functionality using Leaflet.js.
 
 ### Key Functions
-`initializeMap(mapId)`
+```js
+initializeMap(mapId)
+```
 * **Purpose:** Initializes the map and adds weather layers.
 * **Description:**
     * Centers the map on user's geolocation
     * Allows users to toggle between different weather layers (e.g., temperature, clouds).
     * Adds city markers with temperature and capital names.
 
-`addCityMarkers(map)`
+```js
+addCityMarkers(map)
+```
 * **Purpose:** Adds markers for cities on the map.
 * **Description:**
    * Fetches weather data for capitals and displays temperature and names as markers.
    * Uses custom icons for markers.
 * **Relevant commits:** [Added layering to maps](https://github.com/AdrianTayeh/fe24-vc-grupp4/commit/4f15647beed5c237eed1b3aa5bcba71fdc895331#diff-b1bcf0fa8c7cb298699a6405339c97051fc57c2ba44e315ec02d50468a5f198b)
 
-`fetchAllCountries()`
+```js
+fetchAllCountries()
+```
 * **Purpose:** Fetches a list of all countries and their capitals.
 * **Description:**
     * Uses the GeoNames API to retrieve country and capital data.
@@ -59,30 +67,40 @@ This file manages the interactive map functionality using Leaflet.js.
 This file contains functions for fetching data from external APIs.
 
 ### Key Functions
-`fetchPollenData(cityName)`
+```js
+fetchPollenData(cityName)
+```
 * **Purpose:**
 * **Description:**
    *
 * **Relevant commits:**
 
-`weatherFetchForecast(city)`
+```js
+weatherFetchForecast(city)
+```
 * **Purpose:**
 * **Description:**
    *
 * **Relevant commits:**
 
-`weatherFetchCurrent(city)`
+```js
+weatherFetchCurrent(city)
+```
 * **Purpose:**
 * **Description:**
    *
 * **Relevant commits:**
 
-`getCityName(lat, lon)`
+```js
+getCityName(lat, lon)
+```
 * **Purpose:** fetches city name based on coordinates
 * **Description:**
    * Uses the OpenWeatherMap Geocoding API to reverse geocode coordinates.
 
-`airQualityFetch(lat, lon)`
+```js
+airQualityFetch(lat, lon)
+```
 * **Purpose:**
 * **Description:**
    *
@@ -94,13 +112,17 @@ This file contains functions for fetching data from external APIs.
 This file handles the weather functionality on the home page.
 
 ### Key Functions
-`initializeWeather()`
+```js
+initializeWeather()
+```
 * **Purpose:**
 * **Description:**
    *
 * **Relevant commits:**
 
-`displayWeatherData(cityName)`
+```js
+displayWeatherData(cityName)
+```
 * **Purpose:**
 * **Description:**
    *
@@ -113,19 +135,25 @@ This file manages the air quality and pollen data functionality.
 
 ### Key Functions
 
-`initializeData()`
+```js
+initializeData()
+```
 * **Purpose:**
 * **Description:**
    *
 * **Relevant commits:**
 
-`displayPollenInfo(cityName)`
+```js
+displayPollenInfo(cityName)
+```
 * **Purpose:**
 * **Description:**
    *
 * **Relevant commits:**
 
-`displayAirQuality(lat, lon, cityTitle, wind)`
+```js
+displayAirQuality(lat, lon, cityTitle, wind)
+```
 * **Purpose:**
 * **Description:**
    *
