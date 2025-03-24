@@ -4,4 +4,13 @@ This page provides an overview of the key JavaScript files and functions used in
 
 ---
 
-## 1. main.js 
+## 1. main.js
+This file handles the global functionality of the app, including theme toggling and hamburger menu implementation.
+
+### Key Functions
+`setTheme(theme)`
+* **Purpose:** Sets the theme of the app (light or dark).
+* **Description:**
+    * Updates the `data-theme` attribute on the root element.
+    * Ensures the toggle switch reflects the current theme.
+* Relevant commit: [Switch is checked if user has dark mode enabled on load](https://github.com/AdrianTayeh/fe24-vc-grupp4/commit/ee5a11ec71c2bc70bcbfdd720d6f18ff835647ce)
