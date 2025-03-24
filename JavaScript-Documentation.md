@@ -1,5 +1,7 @@
 # JavaScript Documentation
 
-This page documents the JavaScript functionality in the project. Each function is described in detail, including its purpose, parameters, and return values.
+This page provides an overview of the key JavaScript files and functions used in the Weather App, detailing their purpose and functionality.
 
-## Functions
+---
+
+1. ## main.js 
