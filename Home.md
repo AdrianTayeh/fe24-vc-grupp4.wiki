@@ -10,5 +10,3 @@ This wiki serves as the central hub for documentation related to the **fe24-vc-g
 5. [Folder Structure](./Folder-Structure)
 6. [Features](./Features)
 7. [JavaScript Documentation](./JavaScript-Documentation)
-8. [Contributing](./Contributing)
-9. [FAQ](./FAQ)
