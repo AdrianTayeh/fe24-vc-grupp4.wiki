@@ -13,4 +13,9 @@ This file handles the global functionality of the app, including theme toggling 
 * **Description:**
     * Updates the `data-theme` attribute on the root element.
     * Ensures the toggle switch reflects the current theme.
-* Relevant commit: [Switch is checked if user has dark mode enabled on load](https://github.com/AdrianTayeh/fe24-vc-grupp4/commit/ee5a11ec71c2bc70bcbfdd720d6f18ff835647ce)
+
+`prefersDarkScheme`
+* **Purpose:** Detects the user's system preference for dark mode.
+* **Description:**
+    * Automatically sets the initial theme based on user's system settings.
+* **Relevant commit:** [Switch is checked if user has dark mode enabled on load](https://github.com/AdrianTayeh/fe24-vc-grupp4/commit/ee5a11ec71c2bc70bcbfdd720d6f18ff835647ce)
