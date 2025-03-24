@@ -1,0 +1,14 @@
+# Contributions
+This page highlights the contributions made by each team member during the development of the Weather App. Each member played a crucial role in ensuring the success of the project.
+
+---
+
+## [Adrian Tayeh](https://github.com/AdrianTayeh)
+* **Merge conflict leader:** coordinated any merge conflict when pushing and made sure nothing was lost in the process.
+* **Backend Integration:** Created the NodeJS Express server to fetch the APIs in the backend to avoid CORS errors.
+* **Interactive Map:** Developed the map functionality using [Leaflet.js](https://leafletjs.com/), including weather layers and city markers.
+* **HTML & CSS Assistance:** Assisted other members when needed with HTML and CSS problems.
+* **JavaScript Assistance:** Assisted other members when needed with JavaScript problems.
+* **Dark Mode:** Implemented dark/light mode with JavaScript.
+
+---
