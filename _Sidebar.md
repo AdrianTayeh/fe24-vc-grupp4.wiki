@@ -5,5 +5,5 @@
 - [Design Choices](./Design-Choices)
 - [Getting Started](./Getting-Started)
 - [Folder Structure](./Folder-Structure)
-- [JavaScript Documentation](./JavaScript-Documentation)
 - [Features](./Features)
+- [JavaScript Documentation](./JavaScript-Documentation)
