@@ -20,11 +20,11 @@ The colors for the main background-color and the widgets are declared in CSS var
 
 ## Key Design Choices
 
-### 1. *´**The grayscale:** The grayscale is apparent throughout the project. It is fitting for the project since we are displaying maps and widgets. The grayscale for dark-mode provides good overall contrasts to most colors, making them clear to the user. 
+### 1. ***The grayscale:** The grayscale is apparent throughout the project. It is fitting for the project since we are displaying maps and widgets. The grayscale for dark-mode provides good overall contrasts to most colors, making them clear to the user. 
 
-### 2.* **The decision to implement large maps on the page:** The large maps enable clear visibility of the map. Other relevant data is displayed in the sidebar, creating a pleasant interface for the user with good structure. 
+### 2. **The decision to implement large maps on the page:** The large maps enable clear visibility of the map. Other relevant data is displayed in the sidebar, creating a pleasant interface for the user with good structure. 
 
-### 3. * **The use of widgets:** The project uses many widgets. The reason behind the widgets is yet again ease of use and structure. It provides clear and visible structure to the page. It makes navigating the page easier.
+### 3.  **The use of widgets:** The project uses many widgets. The reason behind the widgets is yet again ease of use and structure. It provides clear and visible structure to the page. It makes navigating the page easier.
 
 ---
 
