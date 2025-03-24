@@ -12,3 +12,10 @@ This page highlights the contributions made by each team member during the devel
 * **Dark Mode:** Implemented dark/light mode with JavaScript.
 
 ---
+## [Gustaf Wingren](https://github.com/Sparven0)
+* **Responsible for UX-design:** Created the initial design for all pages. In coordination with team-members.
+* **Responsible for mockup:** Created mockup for the project.
+* **Responsible for WireFrame:** Created WireFrame for the project.
+* **Air-Quality/Pollen page JavaScript developer:** Wrote JavaScript for the Air Quality page to implement all functionality on the page.
+* **Fetch-API integration:** Wrote the base API-fetches to be used throughout the application. 
+* **JavaScript Assistance:** Assisted other members when needed with JavaScript debugging and problems.
