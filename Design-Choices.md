@@ -34,7 +34,13 @@ The project uses many widgets. The reason behind the widgets is yet again ease o
 ## Screenshots
 
 ### Light Mode
-![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-24%20at%2019.54.27.png)
+![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-24%20at%2019.59.05.png)
+![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-24%20at%2020.02.23.png)
+![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-24%20at%2020.02.39.png)
+![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-24%20at%2020.03.01.png)
+![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-24%20at%2020.02.51.png)
+
+
 
 ### Dark Mode
 ![Dark Mode Screenshot]()
