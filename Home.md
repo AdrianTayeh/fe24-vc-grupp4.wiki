@@ -4,9 +4,8 @@ This wiki serves as the central hub for documentation related to the **fe24-vc-g
 
 ## Table of Contents
 1. [Project Overview](./Project-Overview)
-2. [Getting Started](./Getting-Started)
-3. [Contributions](./Contributions)
-4. [Design Choices](./Design-Choices)
-5. [Folder Structure](./Folder-Structure)
-6. [Features](./Features)
-7. [JavaScript Documentation](./JavaScript-Documentation)
+2. [Contributions](./Contributions)
+3. [Design Choices](./Design-Choices)
+4. [Folder Structure](./Folder-Structure)
+5. [Features](./Features)
+6. [JavaScript Documentation](./JavaScript-Documentation)
