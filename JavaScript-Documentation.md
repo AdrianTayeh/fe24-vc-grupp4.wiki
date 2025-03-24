@@ -19,3 +19,9 @@ This file handles the global functionality of the app, including theme toggling 
 * **Description:**
     * Automatically sets the initial theme based on user's system settings.
 * **Relevant commit:** [Switch is checked if user has dark mode enabled on load](https://github.com/AdrianTayeh/fe24-vc-grupp4/commit/ee5a11ec71c2bc70bcbfdd720d6f18ff835647ce)
+
+#### Hamburger Menu Event Listener
+* **Purpose:** Toggles the visibility of the hamburger menu
+* **Description:**
+    * Displays the navigation menu when the hamburger icon is clicked.
+* **Relevant commits:** [Fixed hamburger JS + some CSS](https://github.com/AdrianTayeh/fe24-vc-grupp4/commit/1d2579b1ee6465e10c8a2d63e29d4fdeb06ac844)
