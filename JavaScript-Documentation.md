@@ -4,4 +4,4 @@ This page provides an overview of the key JavaScript files and functions used in
 
 ---
 
-1. ## main.js 
+## 1. main.js 
