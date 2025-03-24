@@ -17,5 +17,6 @@ This page highlights the contributions made by each team member during the devel
 * **Responsible for mockup:** Created mockup for the project.
 * **Responsible for WireFrame:** Created WireFrame for the project.
 * **Air-Quality/Pollen page JavaScript developer:** Wrote JavaScript for the Air Quality page to implement all functionality on the page.
+* **Landing page JavaScript functionality:** Contributed to the main functionality for getting and displaying weatherdata on the landingpage.
 * **Fetch-API integration:** Wrote the base API-fetches to be used throughout the application. 
 * **JavaScript Assistance:** Assisted other members when needed with JavaScript debugging and problems.
