@@ -54,3 +54,6 @@ The project uses many widgets. The reason behind the widgets is yet again ease o
 ![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-25%20at%2009.07.31.png)
 ![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-25%20at%2009.08.54.png)
 
+### Wireframe
+![](https://github.com/AdrianTayeh/fe24-vc-grupp4/blob/Gustafs/Screenshot%202025-03-25%20at%2013.17.01.png)
+
